@@ -1221,7 +1221,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title id="playerPageTitle">Pemutar Video ? ${escapeHtml(courseTitle)}</title>
+    <title id="playerPageTitle">Pemutar Video — ${escapeHtml(courseTitle)}</title>
     <script src="https://cdn.jsdelivr.net/npm/hls.js@1.5.8/dist/hls.min.js"><\/script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -1480,11 +1480,11 @@
             const thumb = 'https://secureimages.teach12.com/tgc/images/m2/wondrium/courses/' + COURSE_ID + '/' + COURSE_ID + '-L' + String(num).padStart(2, '0') + '.jpg';
             const streamUrl = 'https://link.theplatform.com/s/jESqeC/media/guid/2661884195/' + sku + '?formats=m3u';
 
-            document.getElementById('playerPageTitle').textContent = num + ': ' + title + ' ? ' + COURSE_TITLE;
+            document.getElementById('playerPageTitle').textContent = num + ': ' + title + ' — ' + COURSE_TITLE;
             document.getElementById('badgeSku').textContent = sku;
             document.getElementById('badgeEpisode').textContent = 'Kuliah ' + num + ' / ' + LECTURES.length;
             document.getElementById('lecTitle').textContent = num + ': ' + title;
-            document.getElementById('lecSubMeta').textContent = (dur ? 'Durasi: ' + dur + ' ? ' : '') + 'Kursus: ' + COURSE_TITLE;
+            document.getElementById('lecSubMeta').textContent = (dur ? 'Durasi: ' + dur + ' • ' : '') + 'Kursus: ' + COURSE_TITLE;
             document.getElementById('lecDesc').textContent = desc;
 
             document.getElementById('btnRawM3u8').href = streamUrl;
